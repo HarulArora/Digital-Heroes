@@ -64,7 +64,7 @@ export default function SignupPage() {
             role: 'subscriber'
           });
 
-        router.push('/dashboard');
+        router.push('/verify');
         router.refresh();
       }
     } catch (err: any) {
